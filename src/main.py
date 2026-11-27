@@ -18,7 +18,7 @@ def main():
 
     match path.split(".")[-1]:
         case "txt":
-            reader = YamlDataReader()
+            reader = TextDataReader()
         case "yaml" | "yml":
             reader = YamlDataReader()
         case ___:
